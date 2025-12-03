@@ -1,0 +1,15 @@
+{
+  "total_samples": 50,
+  "conflict_samples": 7,
+  "conflict_ratio": "7/50 (14.0%)",
+  "average_confidence": 0.979,
+  "conflict_reasons": {
+    "intent: Multiple different interpretations of intent": 7
+  },
+  "confidence_distribution": {
+    "perfect": 43,
+    "high": 7,
+    "medium": 0,
+    "low": 0
+  }
+}

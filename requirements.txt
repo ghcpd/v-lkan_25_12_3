@@ -1,0 +1,8 @@
+python>=3.8
+# Core dependencies for conflict detection
+# The system uses only standard Python libraries (json, collections, dataclasses, enum)
+# No external dependencies required for core functionality
+
+# Optional: For enhanced testing and reporting
+pytest>=7.0
+pytest-cov>=3.0
