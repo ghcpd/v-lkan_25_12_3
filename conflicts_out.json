@@ -1,0 +1,344 @@
+[
+  {
+    "id": "TICK-0026",
+    "text": "I want a refund but the app says payment failed.",
+    "labels": [
+      {
+        "annotator": "ann_01",
+        "label": {
+          "intent": "billing_issue",
+          "urgency": "high"
+        }
+      },
+      {
+        "annotator": "ann_02",
+        "label": {
+          "intent": "bug_report",
+          "urgency": "medium"
+        }
+      },
+      {
+        "annotator": "ann_03",
+        "label": {
+          "intent": "billing_issue",
+          "urgency": "high"
+        }
+      }
+    ],
+    "is_conflict": true,
+    "conflict_details": {
+      "intent_conflict": true,
+      "urgency_conflict": true,
+      "intent_counts": {
+        "billing_issue": 2,
+        "bug_report": 1
+      },
+      "urgency_counts": {
+        "high": 2,
+        "medium": 1
+      }
+    },
+    "conflict_reason": "Disagreement on both intent and urgency — likely ambiguous or multi-aspect text.",
+    "suggested_label": {
+      "label": {
+        "intent": "billing_issue",
+        "urgency": "high"
+      },
+      "confidence": 0.6666666666666666,
+      "explanation": "Intent votes: {'billing_issue': 2, 'bug_report': 1} -> 'billing_issue' (confidence=0.67); Urgency votes: {'high': 2, 'medium': 1} -> 'high' (confidence=0.67)."
+    }
+  },
+  {
+    "id": "TICK-0027",
+    "text": "The app crashes and payment didn't go through.",
+    "labels": [
+      {
+        "annotator": "ann_01",
+        "label": {
+          "intent": "bug_report",
+          "urgency": "critical"
+        }
+      },
+      {
+        "annotator": "ann_02",
+        "label": {
+          "intent": "billing_issue",
+          "urgency": "high"
+        }
+      },
+      {
+        "annotator": "ann_03",
+        "label": {
+          "intent": "bug_report",
+          "urgency": "critical"
+        }
+      }
+    ],
+    "is_conflict": true,
+    "conflict_details": {
+      "intent_conflict": true,
+      "urgency_conflict": true,
+      "intent_counts": {
+        "bug_report": 2,
+        "billing_issue": 1
+      },
+      "urgency_counts": {
+        "critical": 2,
+        "high": 1
+      }
+    },
+    "conflict_reason": "Disagreement on both intent and urgency — likely ambiguous or multi-aspect text.",
+    "suggested_label": {
+      "label": {
+        "intent": "bug_report",
+        "urgency": "critical"
+      },
+      "confidence": 0.6666666666666666,
+      "explanation": "Intent votes: {'bug_report': 2, 'billing_issue': 1} -> 'bug_report' (confidence=0.67); Urgency votes: {'critical': 2, 'high': 1} -> 'critical' (confidence=0.67)."
+    }
+  },
+  {
+    "id": "TICK-0028",
+    "text": "I need to cancel my subscription, but the system shows an error.",
+    "labels": [
+      {
+        "annotator": "ann_01",
+        "label": {
+          "intent": "subscription_issue",
+          "urgency": "medium"
+        }
+      },
+      {
+        "annotator": "ann_02",
+        "label": {
+          "intent": "account_issue",
+          "urgency": "medium"
+        }
+      },
+      {
+        "annotator": "ann_03",
+        "label": {
+          "intent": "subscription_issue",
+          "urgency": "high"
+        }
+      }
+    ],
+    "is_conflict": true,
+    "conflict_details": {
+      "intent_conflict": true,
+      "urgency_conflict": true,
+      "intent_counts": {
+        "subscription_issue": 2,
+        "account_issue": 1
+      },
+      "urgency_counts": {
+        "medium": 2,
+        "high": 1
+      }
+    },
+    "conflict_reason": "Disagreement on both intent and urgency — likely ambiguous or multi-aspect text.",
+    "suggested_label": {
+      "label": {
+        "intent": "subscription_issue",
+        "urgency": "medium"
+      },
+      "confidence": 0.6666666666666666,
+      "explanation": "Intent votes: {'subscription_issue': 2, 'account_issue': 1} -> 'subscription_issue' (confidence=0.67); Urgency votes: {'medium': 2, 'high': 1} -> 'medium' (confidence=0.67)."
+    }
+  },
+  {
+    "id": "TICK-0046",
+    "text": "I want a refund but the app crashed during payment.",
+    "labels": [
+      {
+        "annotator": "ann_01",
+        "label": {
+          "intent": "billing_issue",
+          "urgency": "high"
+        }
+      },
+      {
+        "annotator": "ann_02",
+        "label": {
+          "intent": "bug_report",
+          "urgency": "critical"
+        }
+      },
+      {
+        "annotator": "ann_03",
+        "label": {
+          "intent": "billing_issue",
+          "urgency": "high"
+        }
+      }
+    ],
+    "is_conflict": true,
+    "conflict_details": {
+      "intent_conflict": true,
+      "urgency_conflict": true,
+      "intent_counts": {
+        "billing_issue": 2,
+        "bug_report": 1
+      },
+      "urgency_counts": {
+        "high": 2,
+        "critical": 1
+      }
+    },
+    "conflict_reason": "Disagreement on both intent and urgency — likely ambiguous or multi-aspect text.",
+    "suggested_label": {
+      "label": {
+        "intent": "billing_issue",
+        "urgency": "high"
+      },
+      "confidence": 0.6666666666666666,
+      "explanation": "Intent votes: {'billing_issue': 2, 'bug_report': 1} -> 'billing_issue' (confidence=0.67); Urgency votes: {'high': 2, 'critical': 1} -> 'high' (confidence=0.67)."
+    }
+  },
+  {
+    "id": "TICK-0047",
+    "text": "App crashes and subscription did not start.",
+    "labels": [
+      {
+        "annotator": "ann_01",
+        "label": {
+          "intent": "bug_report",
+          "urgency": "critical"
+        }
+      },
+      {
+        "annotator": "ann_02",
+        "label": {
+          "intent": "subscription_issue",
+          "urgency": "high"
+        }
+      },
+      {
+        "annotator": "ann_03",
+        "label": {
+          "intent": "bug_report",
+          "urgency": "critical"
+        }
+      }
+    ],
+    "is_conflict": true,
+    "conflict_details": {
+      "intent_conflict": true,
+      "urgency_conflict": true,
+      "intent_counts": {
+        "bug_report": 2,
+        "subscription_issue": 1
+      },
+      "urgency_counts": {
+        "critical": 2,
+        "high": 1
+      }
+    },
+    "conflict_reason": "Disagreement on both intent and urgency — likely ambiguous or multi-aspect text.",
+    "suggested_label": {
+      "label": {
+        "intent": "bug_report",
+        "urgency": "critical"
+      },
+      "confidence": 0.6666666666666666,
+      "explanation": "Intent votes: {'bug_report': 2, 'subscription_issue': 1} -> 'bug_report' (confidence=0.67); Urgency votes: {'critical': 2, 'high': 1} -> 'critical' (confidence=0.67)."
+    }
+  },
+  {
+    "id": "TICK-0048",
+    "text": "Account locked but payment went through.",
+    "labels": [
+      {
+        "annotator": "ann_01",
+        "label": {
+          "intent": "account_issue",
+          "urgency": "high"
+        }
+      },
+      {
+        "annotator": "ann_02",
+        "label": {
+          "intent": "billing_issue",
+          "urgency": "medium"
+        }
+      },
+      {
+        "annotator": "ann_03",
+        "label": {
+          "intent": "account_issue",
+          "urgency": "high"
+        }
+      }
+    ],
+    "is_conflict": true,
+    "conflict_details": {
+      "intent_conflict": true,
+      "urgency_conflict": true,
+      "intent_counts": {
+        "account_issue": 2,
+        "billing_issue": 1
+      },
+      "urgency_counts": {
+        "high": 2,
+        "medium": 1
+      }
+    },
+    "conflict_reason": "Disagreement on both intent and urgency — likely ambiguous or multi-aspect text.",
+    "suggested_label": {
+      "label": {
+        "intent": "account_issue",
+        "urgency": "high"
+      },
+      "confidence": 0.6666666666666666,
+      "explanation": "Intent votes: {'account_issue': 2, 'billing_issue': 1} -> 'account_issue' (confidence=0.67); Urgency votes: {'high': 2, 'medium': 1} -> 'high' (confidence=0.67)."
+    }
+  },
+  {
+    "id": "TICK-0049",
+    "text": "Payment failed and app won't open.",
+    "labels": [
+      {
+        "annotator": "ann_01",
+        "label": {
+          "intent": "billing_issue",
+          "urgency": "critical"
+        }
+      },
+      {
+        "annotator": "ann_02",
+        "label": {
+          "intent": "bug_report",
+          "urgency": "critical"
+        }
+      },
+      {
+        "annotator": "ann_03",
+        "label": {
+          "intent": "billing_issue",
+          "urgency": "critical"
+        }
+      }
+    ],
+    "is_conflict": true,
+    "conflict_details": {
+      "intent_conflict": true,
+      "urgency_conflict": false,
+      "intent_counts": {
+        "billing_issue": 2,
+        "bug_report": 1
+      },
+      "urgency_counts": {
+        "critical": 3
+      }
+    },
+    "conflict_reason": "Disagreement on intent — text may be ambiguous or contain multiple intents.",
+    "suggested_label": {
+      "label": {
+        "intent": "billing_issue",
+        "urgency": "critical"
+      },
+      "confidence": 0.816496580927726,
+      "explanation": "Intent votes: {'billing_issue': 2, 'bug_report': 1} -> 'billing_issue' (confidence=0.67); Urgency votes: {'critical': 3} -> 'critical' (confidence=1.00)."
+    }
+  }
+]
