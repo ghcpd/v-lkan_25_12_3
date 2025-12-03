@@ -1,0 +1,14 @@
+======================================================================
+MULTI-ANNOTATOR CONFLICT DETECTION SUMMARY REPORT
+======================================================================
+
+Total Samples Processed: 50
+Samples with Conflicts: 7 (14.00%)
+Samples without Conflicts: 43
+
+Conflict Breakdown by Field:
+  - Intent conflicts only: 1
+  - Urgency conflicts only: 0
+  - Both fields in conflict: 6
+
+======================================================================
