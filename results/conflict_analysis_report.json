@@ -1,0 +1,104 @@
+{
+  "timestamp": "2025-12-03T13:24:09.482619",
+  "summary": {
+    "total_samples": 50,
+    "conflict_samples": 7,
+    "conflict_ratio": "7/50 (14.0%)",
+    "average_confidence": 0.979
+  },
+  "confidence_distribution": {
+    "perfect": 43,
+    "high": 7,
+    "medium": 0,
+    "low": 0
+  },
+  "conflict_reasons": {
+    "intent: Multiple different interpretations of intent": 7
+  },
+  "sample_conflicts": [
+    {
+      "id": "TICK-0026",
+      "text": "I want a refund but the app says payment failed.",
+      "conflict_reason": "intent: Multiple different interpretations of intent | Mixed billing and technical issues - text contains both payment and app problems | Text mentions both payment failure and system error | urgency: Different urgency perception among annotators",
+      "suggested_label": "billing_issue",
+      "confidence": 0.85,
+      "annotator_labels": {
+        "ann_01": "billing_issue",
+        "ann_02": "bug_report",
+        "ann_03": "billing_issue"
+      }
+    },
+    {
+      "id": "TICK-0027",
+      "text": "The app crashes and payment didn't go through.",
+      "conflict_reason": "intent: Multiple different interpretations of intent | Mixed billing and technical issues - text contains both payment and app problems | Text mentions both payment failure and system error | urgency: Different urgency perception among annotators | Disagreement on whether issue is critical vs high priority",
+      "suggested_label": "bug_report",
+      "confidence": 0.85,
+      "annotator_labels": {
+        "ann_01": "bug_report",
+        "ann_02": "billing_issue",
+        "ann_03": "bug_report"
+      }
+    },
+    {
+      "id": "TICK-0028",
+      "text": "I need to cancel my subscription, but the system shows an error.",
+      "conflict_reason": "intent: Multiple different interpretations of intent | Ambiguity between account and subscription concerns | urgency: Different urgency perception among annotators",
+      "suggested_label": "subscription_issue",
+      "confidence": 0.85,
+      "annotator_labels": {
+        "ann_01": "subscription_issue",
+        "ann_02": "account_issue",
+        "ann_03": "subscription_issue"
+      }
+    },
+    {
+      "id": "TICK-0046",
+      "text": "I want a refund but the app crashed during payment.",
+      "conflict_reason": "intent: Multiple different interpretations of intent | Mixed billing and technical issues - text contains both payment and app problems | Text mentions both payment failure and system error | urgency: Different urgency perception among annotators | Disagreement on whether issue is critical vs high priority",
+      "suggested_label": "billing_issue",
+      "confidence": 0.85,
+      "annotator_labels": {
+        "ann_01": "billing_issue",
+        "ann_02": "bug_report",
+        "ann_03": "billing_issue"
+      }
+    },
+    {
+      "id": "TICK-0047",
+      "text": "App crashes and subscription did not start.",
+      "conflict_reason": "intent: Multiple different interpretations of intent | urgency: Different urgency perception among annotators | Disagreement on whether issue is critical vs high priority",
+      "suggested_label": "bug_report",
+      "confidence": 0.85,
+      "annotator_labels": {
+        "ann_01": "bug_report",
+        "ann_02": "subscription_issue",
+        "ann_03": "bug_report"
+      }
+    },
+    {
+      "id": "TICK-0048",
+      "text": "Account locked but payment went through.",
+      "conflict_reason": "intent: Multiple different interpretations of intent | urgency: Different urgency perception among annotators",
+      "suggested_label": "account_issue",
+      "confidence": 0.85,
+      "annotator_labels": {
+        "ann_01": "account_issue",
+        "ann_02": "billing_issue",
+        "ann_03": "account_issue"
+      }
+    },
+    {
+      "id": "TICK-0049",
+      "text": "Payment failed and app won't open.",
+      "conflict_reason": "intent: Multiple different interpretations of intent | Mixed billing and technical issues - text contains both payment and app problems | Text mentions both payment failure and system error",
+      "suggested_label": "billing_issue",
+      "confidence": 0.85,
+      "annotator_labels": {
+        "ann_01": "billing_issue",
+        "ann_02": "bug_report",
+        "ann_03": "billing_issue"
+      }
+    }
+  ]
+}
