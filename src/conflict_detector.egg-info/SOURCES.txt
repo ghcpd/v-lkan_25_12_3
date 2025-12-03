@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/conflict_detector/__init__.py
+src/conflict_detector/__main__.py
+src/conflict_detector/cli.py
+src/conflict_detector/heuristics.py
+src/conflict_detector/logic.py
+src/conflict_detector/models.py
+src/conflict_detector/reports.py
+src/conflict_detector/utils.py
+src/conflict_detector.egg-info/PKG-INFO
+src/conflict_detector.egg-info/SOURCES.txt
+src/conflict_detector.egg-info/dependency_links.txt
+src/conflict_detector.egg-info/top_level.txt
+tests/test_conflict_detector.py
